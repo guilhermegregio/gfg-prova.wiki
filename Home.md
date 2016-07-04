@@ -576,7 +576,7 @@ _Adiciona um formulário_
 
 * Código do client
 
-	https://github.com/4data/prova-client
+	https://github.com/guilhermegregio/gfg-prova
 
 * Pré-requisitos
 
