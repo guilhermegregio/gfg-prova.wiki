@@ -1,4 +1,4 @@
-## Prova de Javascript
+## Prova de Java
 
 1. [Introdução](#introducao)
 2. [Requisitos para o desenvolvimento](#requisitos)
@@ -28,6 +28,7 @@ Os campos podem ser validados com os seguintes atributos: requerido, somente lei
 * Utilize um gerenciador de dependência
 * Automatize o build
 * Coloque o código no GitHub
+* Não fazer um fork deste repositório
 
 <a name="validacao" />
 ### Validações
